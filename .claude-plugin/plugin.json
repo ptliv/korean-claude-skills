@@ -1,0 +1,10 @@
+{
+  "name": "korean-claude-skills",
+  "version": "1.0.0",
+  "description": "Korean-language Claude Code skills: card news, blog SEO, shorts scripts, small business landing pages, automation audit.",
+  "author": { "name": "ptliv" },
+  "homepage": "https://github.com/ptliv/korean-claude-skills",
+  "repository": "https://github.com/ptliv/korean-claude-skills",
+  "license": "MIT",
+  "keywords": ["korean", "claude-code", "skills", "automation", "seo", "landing-page"]
+}

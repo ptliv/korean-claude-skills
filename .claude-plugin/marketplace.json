@@ -1,0 +1,11 @@
+{
+  "name": "korean-claude-skills",
+  "owner": { "name": "ptliv" },
+  "plugins": [
+    {
+      "name": "korean-claude-skills",
+      "source": "./",
+      "description": "Korean-language Claude Code skills: card news, blog SEO, shorts scripts, small business landing pages, automation audit."
+    }
+  ]
+}
