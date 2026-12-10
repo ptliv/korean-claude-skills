@@ -93,5 +93,7 @@ Issues and PRs are welcome. Add new skills under `skills/<name>/SKILL.md` with `
 
 👉 **[크몽 이지랩스에서 문의하기](https://kmong.com/gig/876488)**
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ptliv) 스킬 유지·추가 작업을 응원하고 싶다면 [GitHub Sponsors](https://github.com/sponsors/ptliv)로 후원할 수 있습니다.
+
 이 저장소가 도움이 되었다면 ⭐ Star 를 눌러 주세요.
 If this repo helped you, please consider starring it.
